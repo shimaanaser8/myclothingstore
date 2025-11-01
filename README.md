@@ -1,9 +1,9 @@
-#  MyClothingStore
+##  MyClothingStore
 
 A simple front-end clothing store website built using **HTML**, **CSS**, and **JavaScript**.  
 It allows users to browse products, add them to the shopping cart, and proceed to a simple checkout page.
 
-#  Features
+##  Features
 
 -  **Product Catalog** : Displays multiple clothing items with images and prices  
 -  **Add to Cart** : Dynamically adds selected items to the cart  
@@ -12,7 +12,7 @@ It allows users to browse products, add them to the shopping cart, and proceed t
 -  **Smooth Navigation** : Simple navigation bar to switch between catalog, cart, and checkout  
 
 
-# Technologies Used
+## Technologies Used
 
 - **HTML5** : Structure and content  
 - **CSS3** : Styling and layout  
