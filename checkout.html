@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="checkout-form">
+        <h2>Checkout</h2>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="address">Address:</label>
+            <textarea id="address" required></textarea>
+            <div  class="checkout-btn2">
+            <button type="submit">Complete Purchase</button>
+            </div>
+        </form>
+    </section>
+
+   
+    <section id="thankYouMessage" style="display: none; text-align: center;">
+        <h2>Thank You!</h2>
+        <p>Your order has been successfully placed. We will deliver your items soon!</p>
+        <button onclick="goHome()">Back to Home</button>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 MyClothingStore. All rights reserved.</p>
+    </footer>
+    
+    
+</body>
+</html>

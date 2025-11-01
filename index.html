@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyClothingStore</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>MyClothing<span>Store</span></h1>
+        <nav>
+            <a href="#">Catalog</a>
+            <a href="#">Cart</a>
+            <a href="#">Checkout</a>
+        </nav>
+    </header>
+    <section class="catalog">
+        <h2>Product Catalog</h2>
+        <div class="products">
+            <div class="product">
+                <img src="tshirt.jpg" alt="T-shirt">
+                <h3>T-shirt</h3>
+                <p>$20</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product2">
+                <img src="jeans.jpg" alt="Jeans">
+                <h3>Jeans</h3>
+                <p>$50</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="jacket.jpg" alt="Jacket">
+                <h3>Jacket</h3>
+                <p>$80</p>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+    </section>
+    <section class="cart">
+        <div  class="cart">
+        <h2>Shopping Cart</h2>
+        
+        <label>Items in Cart:</label>
+        <ul class="cart-items"></ul>
+
+        
+        <p class="total-amount">Total: $0</p>
+        
+        <button class="checkout-btn" onclick="goToCheckout()">Proceed to Checkout</button>
+        </div>
+    </section>
+</body>
+</html>
